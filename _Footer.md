@@ -1,3 +1,5 @@
-Correspondence:
+![logo.png](docs/assets/img/vibspec_logo4b.png)
 
-```Prof. Dr. Axel Mosig, Bioinformatics Group, Ruhr Universität Bochum, Germany```
+**Correspondence:**
+
+Prof. Dr. Axel Mosig, Bioinformatics Group, Ruhr Universität Bochum, Germany
