@@ -1,4 +1,6 @@
-![logo.png](docs/assets/img/vibspec_logo4b.png)
+![logo.png](https://raw.githubusercontent.com/RUB-Bioinf/OpenVibSpec/master/docs/assets/img/vibspec_logo4b.png)
+
+***
 
 **Correspondence:**
 
