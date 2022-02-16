@@ -37,11 +37,8 @@ Due to the inability of docker-containers not running graphical interfaces direc
 (py38) localuser@8087de7548e8:~$ jupyter notebook --ip="*" --no-browser --notebook-dir=/opt/notebooks
 ```
 
-
-
 The notebook start should look like this in the shell:
 ```
-
 [I 09:22:33.052 NotebookApp] Jupyter Notebook 6.4.0 is running at:
 [I 09:22:33.052 NotebookApp] http://8087de7548e8:8888/?token=c061d3ebe26dbcc83bd661740b6e2fee3d8c84373fafa3f5
 [I 09:22:33.052 NotebookApp]  or http://127.0.0.1:8888/?token=c061d3ebe26dbcc83bd661740b6e2fee3d8c84373fafa3f5
@@ -57,7 +54,6 @@ The notebook start should look like this in the shell:
 You have to manually copy the last line to your address-bar of your preferred browser:
 
 ```
-
 http://127.0.0.1:8888/?token=c061d3ebe26dbcc83bd661740b6e2fee3d8c84373fafa3f5
 ```
 
