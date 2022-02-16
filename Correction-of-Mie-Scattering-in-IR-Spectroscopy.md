@@ -20,7 +20,7 @@ corrected, inn = emsc.transform(raw_spectra, internals=True)
 
 As one can see from the screenshot, you get the corrected data in form of an numpy array back.
 
-![dir RawIO](/documentation/Preprocessing/emsc_test.png) 
+![dir RawIO](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/emsc_test.png) 
 
 Important with all the inconsistencies that arise from the many different options are two things.
 Firstly, internally we always use the numpy array as the data standard, so that OpenvibSpec can be embedded well in all Python processes and secondly, always remember the help!
