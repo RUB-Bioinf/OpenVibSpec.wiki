@@ -59,7 +59,7 @@ Loaded model from disk
 
 The screenshot below shows the corrected data as an OpenVibSpec-plot on the left and the corresponding raw data on the right side.
 
-![dir DeepLearning](/documentation/DeepLearning/mie_corrNN.png) 
+![dir DeepLearning](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/mie_corrNN.png) 
 
 Important with all the inconsistencies that arise from the many different options are two things. Firstly, internally we always use the numpy array as the data standard, so that OpenvibSpec can be embedded well in all Python processes and secondly, always remember the help!
 
@@ -104,7 +104,7 @@ plt.show()
 
 By using this deep learning model on uncorrected FITR data from FFPE colon tissue, you get the prediction of the 228.250 data points, used in the given example image below, within less than 20 Seconds on an i5 Laptop w/o an GPU.
 
-![dir DeepLearning](/documentation/DeepLearning/ir_classificationNN.png) 
+![dir DeepLearning](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/ir_classificationNN.png) 
 
 
 ## Transfer Learning with Pre-trained Deep Neural Network
@@ -112,7 +112,7 @@ By using this deep learning model on uncorrected FITR data from FFPE colon tissu
 ## GANs as a framework for morphologic details beyond the diffraction limit in infrared spectroscopic imaging
 A very interesting deep learning application in the field of IR tissue spectroscopy will be implemented in OpenVibSpec via the pre-trained GAN of Falahkheirkhah et al. With this, a generative model can be used to improve the downscaled resolution in spectroscopic image data without having to use light microscopy. The model itself needs the class membership and the IR data in the form of a Matlab file. The data is stored in the folder with label ```out```. In the screenshot shown you can see the loading of the final image plus the display via the python library matplotlib.
 
-![dir DeepLearning](/documentation/DeepLearning/gan_res2.png) 
+![dir DeepLearning](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/gan_res2.png) 
 
 From the point of view of the source codes, this is quickly applicable and simple.
 In the data folder, we have saved two possible test data which were provided to us by Falahkheirkhah and others.
