@@ -46,7 +46,7 @@ chosen_ordinals = device_ordinals_cluster_gpu
 
 So to apply this, these two configurations need to be passed to the model above:
 ```
-model = DeepAttentionMIL(spectra=u, device=device, device_ordinals=chosen_ordinals)
+model = DeepAttentionMIL(spectra=z, device=device, device_ordinals=chosen_ordinals)
 ```
 
 
