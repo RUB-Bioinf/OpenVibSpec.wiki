@@ -92,5 +92,5 @@ predict_CSN(test,
             batch_size = 2,
             alpha = 0.05,
             beta = 0.8,
-           dropout_rate_Unet= 0.2)
+            dropout_rate_Unet= 0.2)
 ```
