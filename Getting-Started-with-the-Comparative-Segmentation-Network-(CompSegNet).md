@@ -1,3 +1,6 @@
+![](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/CompSegNet.png)
+
+
 # [CompSegNet](https://doi.org/10.1101/2021.11.01.21265738doi:medRxiv )
 
 The comparative segmentation network (CompSegNet) is a weakly supervised neural network that is trained on binary sample labels only, but yields a U-Net [Ronneberger et al., 2015] whose output layer as an activation map facilitates segmentation. The activation map is inferred with the help of a pooling neuron whose activation is maximized for e.g. cancer samples and minimized for control samples during training.
