@@ -1,4 +1,4 @@
-https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/SCAE.png
+![](https://github.com/RUB-Bioinf/OpenVibSpec/blob/master/documentation_assets/SCAE.png)
 
 # Stacked Contractive Autoencoder
 
